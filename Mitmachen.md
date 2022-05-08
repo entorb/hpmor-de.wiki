@@ -20,6 +20,28 @@
 * Um Doppeltarbeit zu vermeinden, poste doch bitte eine Meldung (Issue), in dem du ankündigst an welchem Kapitel du arbeiten möchtest, bevor du startest, damit es keine Überschneidungen gibt. (Es sind genug für alle da ;-).
 * Dazu im Reiter [Issues](https://github.com/entorb/hpmor-de/issues) Button "New Issue" verwenden
 
+## Mitmachen
+* Ich freue mich über Mitstreiter
+* Grundkenntnisse in LaTeX und Git sollten ausreichen
+* Bei Fragen und Verbesserungsvorschlägen einfach ein [Ticket](https://github.com/entorb/hpmor-de/issues) öffnen oder mich direkt [kontaktieren](https://entorb.net/hpmor/contact.php?origin=HPMOR)
+* Hier findet ihr die fertig übersetzten und noch zu übersetzenden [Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters)
+* Hier das automatisch erstellte [PDF](https://github.com/entorb/hpmor-de/releases/download/WorkInProgress/hpmor.pdf) des aktuellen Standes
+
+## Links
+### Übersetzungen
+* [Originalfassung](https://www.hpmor.com/)
+* [DE-Übersetzung von Schneefl0cke](https://www.fanfiktion.de/s/60044849000ccc541aef297e/) komplett
+* [DE-Übersetzung von Jost](https://www.fanfiktion.de/s/4cb8beb50000203e067007d0/) Kapitel 1-21
+* [DE-Übersetzung von DieFuechsin](https://www.fanfiktion.de/s/5c793dfe000a402030774dc7/) Kapitel 47-78
+* [DE-Übersetzung von Patneu](https://www.fanfiktion.de/s/55610c610004dede273a3811/) Kapitel 1-38
+* [DE-Übersetzung von TralexHPMOR](https://www.fanfiktion.de/s/59a29b7f000813c22ec1454b/) Kapitel 22-26
+
+### Andere HPMOR Latex Repositories
+* [EN LaTeX Repo](https://github.com/rrthomas/hpmor)
+* [FR LaTeX Repo](https://github.com/yeKcim/hpmor) mit vielen guten Layout Ideen
+* [DE LaTeX Repo von elkablo](https://github.com/elkablo/hpmor) für Kapitel 1-21, basierend auf der Übersetzung von [Jost](https://www.fanfiktion.de/s/4cb8beb50000203e067007d0/)
+
+
 
 ## TODOs / Hier zu ergänzen
 
