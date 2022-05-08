@@ -20,14 +20,11 @@
 * Um Doppeltarbeit zu vermeinden, poste doch bitte eine Meldung (Issue), in dem du ankündigst an welchem Kapitel du arbeiten möchtest, bevor du startest, damit es keine Überschneidungen gibt. (Es sind genug für alle da ;-).
 * Dazu im Reiter [Issues](https://github.com/entorb/hpmor-de/issues) Button "New Issue" verwenden
 
-## Mitmachen
-* Ich freue mich über Mitstreiter
-* Grundkenntnisse in LaTeX und Git sollten ausreichen
-* Bei Fragen und Verbesserungsvorschlägen einfach ein [Ticket](https://github.com/entorb/hpmor-de/issues) öffnen oder mich direkt [kontaktieren](https://entorb.net/hpmor/contact.php?origin=HPMOR)
-* Hier findet ihr die fertig übersetzten und noch zu übersetzenden [Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters)
-* Hier das automatisch erstellte [PDF](https://github.com/entorb/hpmor-de/releases/download/WorkInProgress/hpmor.pdf) des aktuellen Standes
 
 ## Links
+* Hier das automatisch erstellte [PDF](https://github.com/entorb/hpmor-de/releases/download/WorkInProgress/hpmor.pdf) des aktuellen Standes
+* Liste der [Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters)
+
 ### Übersetzungen
 * [Originalfassung](https://www.hpmor.com/)
 * [DE-Übersetzung von Schneefl0cke](https://www.fanfiktion.de/s/60044849000ccc541aef297e/) komplett
