@@ -16,6 +16,10 @@
 * Zeilen die mit einen % beginnen sind auskommentiert und werden in der Erstellung von PDF und eBook ignoriert
 * Englischen Originaltext bitte unverändert auskommentiert belassen. So kann später leichter die Übersetzung mit dem Original verglichen werden.
 
+# Neues Kapitel übersetzen
+* Um Doppeltarbeit zu vermeinden, poste doch bitte eine Meldung (Issue), in dem du ankündigst an welchem Kapitel du arbeiten möchtest, bevor du startest, damit es keine Überschneidungen gibt. (Es sind genug für alle da ;-).
+* Dazu im Reiter [Issues](https://github.com/entorb/hpmor-de/issues) Button "New Issue" verwenden
+
 
 ## TODOs / Hier zu ergänzen
 
