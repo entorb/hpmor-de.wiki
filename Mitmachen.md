@@ -32,6 +32,7 @@
 * [DE-Übersetzung von DieFuechsin](https://www.fanfiktion.de/s/5c793dfe000a402030774dc7/) Kapitel 47-78
 * [DE-Übersetzung von Patneu](https://www.fanfiktion.de/s/55610c610004dede273a3811/) Kapitel 1-38
 * [DE-Übersetzung von TralexHPMOR](https://www.fanfiktion.de/s/59a29b7f000813c22ec1454b/) Kapitel 22-26
+* **[Kopien der 5 obigen Übersetzungen, in LaTeX-Code konvertiert](https://github.com/entorb/hpmor-de/tree/de-translations/chapters/translations/5-latex-clean)**
 
 ### Andere HPMOR Latex Repositories
 * [EN LaTeX Repo](https://github.com/rrthomas/hpmor)
