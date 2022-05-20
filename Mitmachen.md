@@ -1,5 +1,5 @@
 # Neues Kapitel übersetzen
-* [Kopien der 5 unten stehenden Übersetzungen, in LaTeX-Code konvertiert](https://github.com/entorb/hpmor-de/tree/de-translations/chapters/translations/5-latex-clean) machen das Leben leichter. Diese wollen nun absatzweise in den englischen Originaltext kopiert werden.
+* [Kopien der 5 unten stehenden Übersetzungen, in LaTeX-Code konvertiert](https://github.com/entorb/hpmor-de/tree/de-translations/chapters/translations/5-latex-clean) machen das Leben leichter. Diese wollen nun absatzweise in den englischen [Originaltext](https://github.com/entorb/hpmor-de/tree/master/chapters) kopiert werden.
 * Liste der [Kapitel dieser Fassung](https://github.com/entorb/hpmor-de/tree/master/chapters). Die bereits übersetzen Kapitel tragen den Namen des Übersetzers im Dateinamen.
 * Um Doppeltarbeit zu vermeiden, poste doch bitte eine Meldung (Issue), in dem du ankündigst an welchem Kapitel du arbeiten möchtest, bevor du startest, damit es keine Überschneidungen gibt. (Es sind genug für alle da ;-).
 * Dazu im Reiter [Issues](https://github.com/entorb/hpmor-de/issues) Button "New Issue" verwenden
