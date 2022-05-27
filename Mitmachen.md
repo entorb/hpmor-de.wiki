@@ -1,20 +1,16 @@
 # Mitmachen
-Es gibt viel zu tun ;-)
+Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesserung der Übersetzung mitzuwirken.
 
-# Neues Kapitel übersetzen
-* [Kopien der 5 unten stehenden Übersetzungen, in LaTeX-Code konvertiert](https://github.com/entorb/hpmor-de/tree/de-translations/chapters/translations/5-latex-clean) machen das Leben leichter. Diese wollen nun absatzweise in den englischen [Originaltext](https://github.com/entorb/hpmor-de/tree/master/chapters) kopiert werden.
-* Liste der [Kapitel dieser Fassung](https://github.com/entorb/hpmor-de/tree/master/chapters). Die bereits übersetzen Kapitel tragen den Namen des Übersetzers im Dateinamen.
-* Um Doppeltarbeit zu vermeiden, poste doch bitte eine [Meldung (Issue)](https://github.com/entorb/hpmor-de/issues), in dem du ankündigst an welchem Kapitel du arbeiten möchtest, bevor du startest, damit es keine Überschneidungen gibt. (Es sind genug für alle da ;-).
+## Hinweise zum Quelltext
+* In Jedem Kapitel ist der englische Originaltext auskommentiert und Absatzweise erhalten. So kann leicht die Übersetzung mit dem Original verglichen und ggf. verbessert werden.
+* Zeilen die mit einem % beginnen sind auskommentiert und werden in der Erstellung von PDF und eBook ignoriert
 
-# Weitere offene Aufgaben
+## Aufgaben und Ideen
 * Korrekturlesen
-* Weitere Ideen, siehe [Issues](https://github.com/entorb/hpmor-de/issues)
+* Übersetzungen verbessern
+* weitere Ideen: siehe [Issues](https://github.com/entorb/hpmor-de/issues)
 
-# Hinweise zum Quelltext
-* Zeilen die mit einen % beginnen sind auskommentiert und werden in der Erstellung von PDF und eBook ignoriert
-* Englischen Originaltext bitte unverändert auskommentiert belassen. So kann später leichter die Übersetzung mit dem Original verglichen werden.
-
-# GitHub-Schnellstart
+## GitHub-Schnellstart
 
 0. bei GitHub.com anmelden
 1. Datei des Kapitels im Quelltextordner [chapters](https://github.com/entorb/hpmor-de/tree/master/chapters) öffnen (z.B. hpmor-chapter-006.tex)
@@ -29,11 +25,11 @@ Es gibt viel zu tun ;-)
 8. Erst wenn Du auf der nächsten Seite "Create pull request" klickst, geht dieser Änderungsvorschlag zur Begutachtung an Quelle (das Repository [entorb/hpmor-de](https://github.com/entorb/hpmor-de))
 
 
-# Links
+## Links
 * Hier das automatisch erstellte [PDF](https://github.com/entorb/hpmor-de/releases/download/WorkInProgress/hpmor.pdf) des aktuellen Standes
 * Liste der [Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters)
 
-## Übersetzungen
+### Übersetzungen
 * [Originalfassung](https://www.hpmor.com/)
 * [DE-Übersetzung von Schneefl0cke](https://www.fanfiktion.de/s/60044849000ccc541aef297e/) komplett
 * [DE-Übersetzung von Jost](https://www.fanfiktion.de/s/4cb8beb50000203e067007d0/) Kapitel 1-21
@@ -42,16 +38,16 @@ Es gibt viel zu tun ;-)
 * [DE-Übersetzung von TralexHPMOR](https://www.fanfiktion.de/s/59a29b7f000813c22ec1454b/) Kapitel 22-26
 * **[Kopien der 5 obigen Übersetzungen, in LaTeX-Code konvertiert](https://github.com/entorb/hpmor-de/tree/de-translations/chapters/translations/5-latex-clean)**
 
-## Andere HPMOR Latex Repositories
+### Andere HPMOR Latex Repositories
 * [EN LaTeX Repo](https://github.com/rrthomas/hpmor)
 * [FR LaTeX Repo](https://github.com/yeKcim/hpmor) mit vielen guten Layout Ideen
 * [DE LaTeX Repo von elkablo](https://github.com/elkablo/hpmor) für Kapitel 1-21, basierend auf der Übersetzung von [Jost](https://www.fanfiktion.de/s/4cb8beb50000203e067007d0/)
 
 
 
-# TODOs / Hier zu ergänzen
+## TODOs / Hier zu ergänzen
 
-## Nachträgliche Änderung Deines Änderungsvorschlags
+### Nachträgliche Änderung Deines Änderungsvorschlags
 
 <!--
 1. Beim Anlegen Deines ersten Änderungsvorschlags wird das ganze hpmor-de "Repository" in Deinen Account gespiegelt 
