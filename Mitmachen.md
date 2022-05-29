@@ -23,8 +23,9 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 8. Erst wenn Du auf der nächsten Seite "Create pull request" klickst, geht dieser Änderungsvorschlag zur Begutachtung an Quelle (das Repository [entorb/hpmor-de](https://github.com/entorb/hpmor-de))
 
 ## Links
-* Automatisch erstellte [aktuelle Version](https://github.com/entorb/hpmor-de/releases/download/WorkInProgress/hpmor.pdf) von PDFs und eBooks
-* [Qulltext der Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters)
+* [Aktuelle Version von PDFs und eBooks](https://github.com/entorb/hpmor-de/releases/download/WorkInProgress/hpmor.pdf) (automatisch aktualisiert bei Änderungen)
+* [Quelltext der Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters)
+* [Kontakt bei Fragen](https://entorb.net/hpmor/contact.php?origin=HPMOR)
 
 ### Übersetzungen
 * [Originalfassung](https://www.hpmor.com/)
