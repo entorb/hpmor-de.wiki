@@ -1,16 +1,15 @@
 Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesserung der Übersetzung mitzuwirken.
 
 ## Hinweise zum Quelltext
-* In Jedem Kapitel ist der englische Originaltext auskommentiert und Absatzweise erhalten. So kann leicht die Übersetzung mit dem Original verglichen und ggf. verbessert werden.
+* In jedem [Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters) ist über jedem Absatz der englische Originaltext auskommentiert hinterlegt. So kann leicht die Übersetzung mit dem Original verglichen und ggf. verbessert werden.
 * Zeilen die mit einem % beginnen sind auskommentiert und werden in der Erstellung von PDF und eBook ignoriert
 
 ## Aufgaben und Ideen
 * Korrekturlesen
 * Übersetzungen verbessern
-* weitere Ideen: siehe [Issues](https://github.com/entorb/hpmor-de/issues)
+* siehe auch [Liste der Issues und Ideen](https://github.com/entorb/hpmor-de/issues)
 
-## GitHub-Schnellstart
-
+## GitHub Schnellstart Anleitung
 0. bei GitHub.com anmelden
 1. Datei des Kapitels im Quelltextordner [chapters](https://github.com/entorb/hpmor-de/tree/master/chapters) öffnen (z.B. hpmor-chapter-006.tex)
 2. Über den Stift Button oben rechts den Bearbeite-Modus aktivieren <br/>
@@ -23,10 +22,9 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 (technisch wird nun ein "Branch" dieser Änderung in deiner Kopie des Repositories hpmor-de angelegt)
 8. Erst wenn Du auf der nächsten Seite "Create pull request" klickst, geht dieser Änderungsvorschlag zur Begutachtung an Quelle (das Repository [entorb/hpmor-de](https://github.com/entorb/hpmor-de))
 
-
 ## Links
-* Hier das automatisch erstellte [PDF](https://github.com/entorb/hpmor-de/releases/download/WorkInProgress/hpmor.pdf) des aktuellen Standes
-* Liste der [Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters)
+* Automatisch erstellte [aktuelle Version](https://github.com/entorb/hpmor-de/releases/download/WorkInProgress/hpmor.pdf) von PDFs und eBooks
+* [Qulltext der Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters)
 
 ### Übersetzungen
 * [Originalfassung](https://www.hpmor.com/)
@@ -35,10 +33,10 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 * [DE-Übersetzung von DieFuechsin](https://www.fanfiktion.de/s/5c793dfe000a402030774dc7/) Kapitel 34-78
 * [DE-Übersetzung von Patneu](https://www.fanfiktion.de/s/55610c610004dede273a3811/) Kapitel 1-38
 * [DE-Übersetzung von TralexHPMOR](https://www.fanfiktion.de/s/59a29b7f000813c22ec1454b/) Kapitel 22-26
-* **[Kopien der 5 obigen Übersetzungen, in LaTeX-Code konvertiert](https://github.com/entorb/hpmor-de/tree/de-translations/chapters/translations/5-latex-clean)**
+* [Kopien der 5 obigen Übersetzungen, in LaTeX-Code konvertiert](https://github.com/entorb/hpmor-de/tree/de-translations/chapters/translations/5-latex-clean)
 
 ### Andere HPMOR Latex Repositories
-* [EN LaTeX Repo](https://github.com/rrthomas/hpmor)
+* [EN LaTeX Repo](https://github.com/rrthomas/hpmor) origin dieses Forks
 * [FR LaTeX Repo](https://github.com/yeKcim/hpmor) mit vielen guten Layout Ideen
 * [DE LaTeX Repo von elkablo](https://github.com/elkablo/hpmor) für Kapitel 1-21, basierend auf der Übersetzung von [Jost](https://www.fanfiktion.de/s/4cb8beb50000203e067007d0/)
 
