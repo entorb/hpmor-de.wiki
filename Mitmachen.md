@@ -1,4 +1,3 @@
-# Mitmachen
 Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesserung der Übersetzung mitzuwirken.
 
 ## Hinweise zum Quelltext
