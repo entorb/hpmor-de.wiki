@@ -6,7 +6,7 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 
 ## Aufgaben und Ideen
 * Korrekturlesen
-* Übersetzungen verbessern
+* Übersetzung verbessern
 * siehe auch [Liste der Issues und Ideen](https://github.com/entorb/hpmor-de/issues)
 
 ## GitHub Schnellstart Anleitung
@@ -24,7 +24,7 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 
 ## Links
 * [Aktuelle Version (PDFs und eBooks)](https://github.com/entorb/hpmor-de/releases/tag/WorkInProgress) (automatisch aktualisiert bei Änderungen)
-* [Quelltext der Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters)
+* [Quelltext der Kapitel](https://github.com/entorb/hpmor-de/tree/main/chapters)
 * [Kontakt bei Fragen](https://entorb.net/hpmor/contact.php?origin=HPMOR)
 
 ### Übersetzungen
@@ -35,7 +35,7 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 * [DE-Übersetzung von Patneu](https://www.fanfiktion.de/s/55610c610004dede273a3811/) Kapitel 1-38
 * [DE-Übersetzung von TralexHPMOR](https://www.fanfiktion.de/s/59a29b7f000813c22ec1454b/) Kapitel 22-26
 * [Kopien der 5 obigen Übersetzungen, in LaTeX-Code konvertiert](https://github.com/entorb/hpmor-de/tree/de-translations/chapters/translations/5-latex-clean)
-* Weitere Übersetzungen, siehe [hpmor.com](http://www.hpmor.com/info/) und [Wikipeida](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Methods_of_Rationality#Translations)
+* Übersetzungen in andere Sprachen, siehe [hpmor.com](http://www.hpmor.com/info/) und [Wikipeida](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Methods_of_Rationality#Translations)
 
 ### Andere HPMOR Latex Repositories
 * [EN LaTeX Repo](https://github.com/rrthomas/hpmor) origin dieses Forks
