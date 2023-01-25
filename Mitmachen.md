@@ -2,7 +2,7 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 
 ## Hinweise zum Quelltext
 * Zeilen die mit einem % beginnen sind auskommentiert und werden in der Erstellung von PDF und eBook ignoriert
-* In jedem [Kapitel](https://github.com/entorb/hpmor-de/tree/master/chapters) ist über jedem Absatz der englische Originaltext auskommentiert hinterlegt. So kann leicht die Übersetzung mit dem Original verglichen und ggf. verbessert werden.
+* In jedem [Kapitel](https://github.com/entorb/hpmor-de/tree/main/chapters) ist über jedem Absatz der englische Originaltext auskommentiert hinterlegt. So kann leicht die Übersetzung mit dem Original verglichen und ggf. verbessert werden.
 
 ## Aufgaben und Ideen
 * Korrekturlesen
@@ -11,7 +11,7 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 
 ## GitHub Schnellstart Anleitung
 0. bei GitHub.com anmelden
-1. Datei des Kapitels im Quelltextordner [chapters](https://github.com/entorb/hpmor-de/tree/master/chapters) öffnen (z.B. hpmor-chapter-006.tex)
+1. Datei des Kapitels im Quelltextordner [chapters](https://github.com/entorb/hpmor-de/tree/main/chapters) öffnen (z.B. hpmor-chapter-006.tex)
 2. Über den Stift Button oben rechts den Bearbeite-Modus aktivieren <br/>
 ![image](https://user-images.githubusercontent.com/59419684/167296952-09e113c1-6ffc-4525-b527-3c082b01ad0e.png)
 3. Textstelle suchen (STRG+F = Suche)
