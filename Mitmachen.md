@@ -28,7 +28,7 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 * [Kontakt bei Fragen](https://entorb.net/hpmor/contact.php?origin=HPMOR)
 
 ### Übersetzungen
-* [Originalfassung](https://www.hpmor.com/)
+* [hpmor.com](https://www.hpmor.com/)
 * [DE-Übersetzung von Schneefl0cke](https://www.fanfiktion.de/s/60044849000ccc541aef297e/) komplett
 * [DE-Übersetzung von Jost](https://www.fanfiktion.de/s/4cb8beb50000203e067007d0/) Kapitel 1-21
 * [DE-Übersetzung von DieFuechsin](https://www.fanfiktion.de/s/5c793dfe000a402030774dc7/) Kapitel 34-78
@@ -42,8 +42,6 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 * [FR LaTeX Repo](https://github.com/yeKcim/hpmor) mit vielen guten Layout Ideen
 * [DE LaTeX Repo von elkablo](https://github.com/elkablo/hpmor) für Kapitel 1-21, basierend auf der Übersetzung von [Jost](https://www.fanfiktion.de/s/4cb8beb50000203e067007d0/)
 
-
-
 ## TODOs / Hier zu ergänzen
 
 ### Nachträgliche Änderung Deines Änderungsvorschlags
@@ -52,4 +50,3 @@ Dies ist ein OpenSource Projekt, jeder ist herzlich willkommen an der Verbesseru
 1. Beim Anlegen Deines ersten Änderungsvorschlags wird das ganze hpmor-de "Repository" in Deinen Account gespiegelt 
 2. Dieser Spiegel gehört nun Dir und Du kannst dort tun, lassen und experimentieren soviel du möchtest.
 -->
-
